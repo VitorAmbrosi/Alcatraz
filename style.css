@@ -1,0 +1,62 @@
+* {margin: 0; padding: 0; box-sizing: border-box;}
+
+body {display: flex; flex-direction: column; 
+    height: 100vh; min-height: 100%; width: 100%; align-items: center; justify-content: center;}
+
+#tabuleiro {
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    height: 100%;
+    width: 100%;
+}
+
+
+.btn {
+    flex-basis: calc(100%/9);
+    border: solid 2px black;
+    background-color: lightgreen;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    height: 90px;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: rgb(144, 238, 144, 0.7)
+}
+
+#barco, #prisao {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 10%;
+    font-weight: bold;
+    font-size: 200%;
+    border: solid 3px black;
+}
+
+#barco {
+   background-color: burlywood;
+}
+#prisao {
+    background-color: black;
+    gap: 5px;
+}
+
+
+
+.jogador {height: 50px; width: 50px; }
+.jogador:hover {
+    cursor: pointer;
+}
+
+#jogador1 {background-color: blue;}
+#jogador2 {background-color: red;}
+
+.atual {background-color: aqua !important;}
+
+#barco:hover {cursor: pointer;}
